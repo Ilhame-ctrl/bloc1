@@ -9,4 +9,3 @@ print(f"3 x {article}")
 print(f"Total : {Total:.2f} DH")
 print(f"Remise : {montant_remise:.2f} DH")
 print(f"À payer : {apayer:.2f} DH")
-
